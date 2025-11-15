@@ -1,0 +1,10 @@
+-- Roblox Chat Spammer Script
+-- Spams "just do it" 300 times in chat
+
+local msg = "just do it"
+local chat = game:GetService("ReplicatedStorage").DefaultChatSystemChatEvents.SayMessageRequest
+
+for i = 1, 300 do
+    chat:FireServer(msg, "All")
+    wait(0.05)  -- wait a bit to avoid kicking for spam
+end
